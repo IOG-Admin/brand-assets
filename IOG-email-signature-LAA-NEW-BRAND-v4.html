@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Install Signature – Laura Arrillaga-Andreessen</title>
+  <style>
+    body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; background: #f5f5f7; margin: 0; padding: 20px; color: #1d1d1f; }
+    .card { max-width: 740px; margin: 0 auto; background: #ffffff; border-radius: 14px; padding: 20px; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+    .ui { -webkit-user-select: none; user-select: none; }
+    h2 { margin: 0 0 8px 0; font-size: 18px; }
+    p.note { margin: 0 0 16px 0; font-size: 14px; color: #555; line-height: 1.4; }
+    button { width: 100%; padding: 14px; font-size: 16px; font-weight: 600; color: #ffffff; background: #000000; border: none; border-radius: 10px; cursor: pointer; }
+    button.copied { background: #2e7d32; }
+    .preview-wrap { margin-top: 20px; padding: 16px; border: 1px solid #e5e5e7; border-radius: 10px; overflow-x: auto; background: #ffffff; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="ui">
+      <h2>Laura's Email Signature</h2>
+      <p class="note">Make sure iPhone <strong>Light Mode</strong> is on before pasting, then tap the button below.</p>
+      <button id="copyBtn" type="button" onclick="copySignature()">Tap to Copy Signature</button>
+    </div>
+
+    <div class="preview-wrap">
+      <div id="sig-source">
+        <table role="presentation" width="700" cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse; font-family: Arial, Helvetica, sans-serif; width: 700px; min-width: 700px; color: #000000; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;">
+          <tr>
+            <td width="208" valign="middle" style="width: 208px; min-width: 208px; padding: 8px 28px 8px 0; vertical-align: middle;">
+              <img src="https://raw.githubusercontent.com/communicationsmarketinginstitute/brand-assets/main/IOG_Logo_Color_Email.png"
+                   alt="Institute on Generosity"
+                   width="180" height="51"
+                   style="display: block; border: 0; outline: none; text-decoration: none; width: 180px; height: 51px; min-width: 180px; max-width: 180px;" />
+            </td>
+            <td width="472" valign="middle" style="width: 472px; min-width: 472px; border-left: 1px solid #c0c0c0; padding: 0 0 0 19px; vertical-align: middle;">
+              <table role="presentation" width="472" cellpadding="0" cellspacing="0" border="0" style="border-collapse: collapse; width: 472px; font-family: Arial, Helvetica, sans-serif; -webkit-text-size-adjust: 100%; -ms-text-size-adjust: 100%;">
+                <tr>
+                  <td nowrap style="padding: 0; font-family: Arial, Helvetica, sans-serif; font-size: 16px; line-height: 19px; mso-line-height-rule: exactly; white-space: nowrap;">
+                    <font face="Arial, Helvetica, sans-serif" color="#000000"><span style="font-family: Arial, Helvetica, sans-serif; font-size: 16px; font-weight: bold; color: #000000; line-height: 19px;">Laura Arrillaga-Andreessen</span></font>
+                  </td>
+                </tr>
+                <tr>
+                  <td nowrap style="padding: 0; font-family: Arial, Helvetica, sans-serif; font-size: 14px; line-height: 17px; mso-line-height-rule: exactly; white-space: nowrap;">
+                    <font face="Arial, Helvetica, sans-serif" color="#555555"><span style="font-family: Arial, Helvetica, sans-serif; font-size: 14px; font-weight: normal; color: #555555; line-height: 17px;">Founder/Chairman, Institute on Generosity</span></font>
+                  </td>
+                </tr>
+                <tr>
+                  <td nowrap style="padding: 0; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 15px; mso-line-height-rule: exactly; white-space: nowrap;">
+                    <font face="Arial, Helvetica, sans-serif" color="#555555"><span style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: normal; color: #555555; line-height: 15px;">Lecturer in Business Strategy, Stanford Graduate School of Business</span></font>
+                  </td>
+                </tr>
+                <tr>
+                  <td nowrap style="padding: 0; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 15px; mso-line-height-rule: exactly; white-space: nowrap;">
+                    <font face="Arial, Helvetica, sans-serif" color="#555555"><span style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: normal; color: #555555; line-height: 15px;">Author, <a href="https://www.amazon.com/Giving-2-0-Transform-Your-World/dp/1118119401" style="color: #000000; text-decoration: underline;"><font color="#000000"><span style="color: #000000; text-decoration: underline;">Giving 2.0: Transform Your Giving and Our World</span></font></a> (Wiley&rsquo;s Jossey-Bass 2011)</span></font>
+                  </td>
+                </tr>
+                <tr>
+                  <td nowrap style="padding: 0; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 15px; mso-line-height-rule: exactly; white-space: nowrap;">
+                    <font face="Arial, Helvetica, sans-serif" color="#555555"><span style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: normal; color: #555555; line-height: 15px;">Founder/Chairman, Andreessen Philanthropies</span></font>
+                  </td>
+                </tr>
+                <tr>
+                  <td nowrap style="padding: 0; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 15px; mso-line-height-rule: exactly; white-space: nowrap;">
+                    <font face="Arial, Helvetica, sans-serif" color="#555555"><span style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: normal; color: #555555; line-height: 15px;">Founder/Chairman, Arrillaga Philanthropies</span></font>
+                  </td>
+                </tr>
+                <tr>
+                  <td nowrap style="padding: 0; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 15px; mso-line-height-rule: exactly; white-space: nowrap;">
+                    <font face="Arial, Helvetica, sans-serif" color="#555555"><span style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: normal; color: #555555; line-height: 15px;">Founder/Chairman Emeritus (1998-2026), <a href="https://www.sv2.org/" style="color: #000000; text-decoration: underline;"><font color="#000000"><span style="color: #000000; text-decoration: underline;">SV2</span></font></a> (Silicon Valley Social Venture Fund)</span></font>
+                  </td>
+                </tr>
+                <tr>
+                  <td nowrap style="padding: 0; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 15px; mso-line-height-rule: exactly; white-space: nowrap;">
+                    <font face="Arial, Helvetica, sans-serif" color="#555555"><span style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: normal; color: #555555; line-height: 15px;">Founder/Chairman (2006-2024), Stanford Center on Philanthropy and Civil Society</span></font>
+                  </td>
+                </tr>
+                <tr>
+                  <td nowrap style="padding: 4px 0 0 0; font-family: Arial, Helvetica, sans-serif; font-size: 12px; line-height: 15px; mso-line-height-rule: exactly; white-space: nowrap;">
+                    <font face="Arial, Helvetica, sans-serif" color="#000000"><span style="font-family: Arial, Helvetica, sans-serif; font-size: 12px; font-weight: bold; color: #000000; line-height: 15px;"><a href="https://instituteongenerosity.org" style="color: #000000; font-weight: bold; text-decoration: underline;"><font color="#000000"><span style="color: #000000; font-weight: bold; text-decoration: underline;">instituteongenerosity.org</span></font></a>&nbsp;|&nbsp;<a href="https://www.linkedin.com/company/instituteongen/" style="color: #000000; font-weight: bold; text-decoration: underline;"><font color="#000000"><span style="color: #000000; font-weight: bold; text-decoration: underline;">LinkedIn</span></font></a></span></font>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <tr>
+            <td colspan="2" width="700" style="width: 700px; padding: 12px 0 0 0; font-family: Arial, Helvetica, sans-serif; font-size: 11px; line-height: 14px; mso-line-height-rule: exactly; text-align: left;">
+              <font face="Arial, Helvetica, sans-serif" color="#666666"><span style="font-family: Arial, Helvetica, sans-serif; font-size: 11px; font-weight: normal; color: #666666; line-height: 14px;">This email and any attachments thereto may contain private, confidential, and privileged material for the sole use of the intended recipient. Any review, copying, or distribution of this email (or any attachments thereto) by others is strictly prohibited. If you are not the intended recipient, please contact the sender immediately and permanently delete the original and any copies of this email and any attachments thereto.</span></font>
+            </td>
+          </tr>
+        </table>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    async function copySignature() {
+      const el = document.getElementById('sig-source');
+      const html = el.innerHTML.trim();
+      const text = el.innerText.trim();
+      const btn = document.getElementById('copyBtn');
+
+      try {
+        if (navigator.clipboard && window.ClipboardItem) {
+          await navigator.clipboard.write([
+            new ClipboardItem({
+              'text/html': new Blob([html], { type: 'text/html' }),
+              'text/plain': new Blob([text], { type: 'text/plain' })
+            })
+          ]);
+        } else {
+          throw new Error('Fallback');
+        }
+      } catch (e) {
+        const range = document.createRange();
+        range.selectNodeContents(el);
+        const sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(range);
+        document.execCommand('copy');
+        sel.removeAllRanges();
+      }
+
+      btn.textContent = 'Copied! Now Paste in Settings → Apps → Mail → Signature';
+      btn.classList.add('copied');
+    }
+  </script>
+</body>
+</html>
